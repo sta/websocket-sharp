@@ -108,8 +108,7 @@ namespace WebSocketSharp.Server
     ///   </para>
     /// </remarks>
     /// <param name="port">
-    /// An <see cref="int"/> that specifies the number of the port on which
-    /// to listen.
+    /// An <see cref="int"/> that specifies the port number to listen on.
     /// </param>
     /// <exception cref="ArgumentOutOfRangeException">
     /// <paramref name="port"/> is less than 1 or greater than 65535.
