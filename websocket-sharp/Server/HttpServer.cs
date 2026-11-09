@@ -104,7 +104,7 @@ namespace WebSocketSharp.Server
     ///   <see cref="System.Net.IPAddress.Any"/> and <paramref name="port"/>.
     ///   </para>
     ///   <para>
-    ///   It provides secure connections if <paramref name="port"/> is 443.
+    ///   It supports secure connections if <paramref name="port"/> is 443.
     ///   </para>
     /// </remarks>
     /// <param name="port">
