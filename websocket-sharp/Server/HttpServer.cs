@@ -133,7 +133,7 @@ namespace WebSocketSharp.Server
     ///   is https; otherwise, port 80 is used.
     ///   </para>
     ///   <para>
-    ///   The new instance provides secure connections if the scheme of
+    ///   The new instance supports secure connections if the scheme of
     ///   <paramref name="url"/> is https.
     ///   </para>
     /// </remarks>
