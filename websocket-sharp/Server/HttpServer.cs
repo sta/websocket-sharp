@@ -128,13 +128,13 @@ namespace WebSocketSharp.Server
     ///   port of <paramref name="url"/>.
     ///   </para>
     ///   <para>
+    ///   It supports secure connections if the scheme of <paramref name="url"/>
+    ///   is https.
+    ///   </para>
+    ///   <para>
     ///   Either port 80 or 443 is used if <paramref name="url"/> includes
     ///   no port. Port 443 is used if the scheme of <paramref name="url"/>
     ///   is https; otherwise, port 80 is used.
-    ///   </para>
-    ///   <para>
-    ///   The new instance supports secure connections if the scheme of
-    ///   <paramref name="url"/> is https.
     ///   </para>
     /// </remarks>
     /// <param name="url">
