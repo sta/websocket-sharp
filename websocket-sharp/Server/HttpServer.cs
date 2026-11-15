@@ -230,7 +230,7 @@ namespace WebSocketSharp.Server
     /// </remarks>
     /// <param name="address">
     /// A <see cref="System.Net.IPAddress"/> that specifies the local IP
-    /// address on which to listen.
+    /// address to listen on.
     /// </param>
     /// <param name="port">
     /// An <see cref="int"/> that specifies the number of the port on which
