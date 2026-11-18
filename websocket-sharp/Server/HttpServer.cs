@@ -262,8 +262,7 @@ namespace WebSocketSharp.Server
     /// address to listen on.
     /// </param>
     /// <param name="port">
-    /// An <see cref="int"/> that specifies the number of the port on which
-    /// to listen.
+    /// An <see cref="int"/> that specifies the port number to listen on.
     /// </param>
     /// <param name="secure">
     /// A <see cref="bool"/>: <c>true</c> if the new instance provides
