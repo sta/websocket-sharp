@@ -265,7 +265,7 @@ namespace WebSocketSharp.Server
     /// An <see cref="int"/> that specifies the port number to listen on.
     /// </param>
     /// <param name="secure">
-    /// A <see cref="bool"/>: <c>true</c> if the new instance provides
+    /// A <see cref="bool"/>: <c>true</c> if the new instance supports
     /// secure connections; otherwise, <c>false</c>.
     /// </param>
     /// <exception cref="ArgumentException">
