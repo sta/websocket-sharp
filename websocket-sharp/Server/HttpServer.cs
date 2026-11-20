@@ -306,7 +306,7 @@ namespace WebSocketSharp.Server
     /// </summary>
     /// <value>
     /// A <see cref="System.Net.IPAddress"/> that represents the local IP
-    /// address on which to listen for incoming requests.
+    /// address to listen for incoming requests on.
     /// </value>
     public System.Net.IPAddress Address {
       get {
