@@ -465,7 +465,7 @@ namespace WebSocketSharp.Server
     /// Gets a value indicating whether the server supports secure connections.
     /// </summary>
     /// <value>
-    /// <c>true</c> if the server provides a secure connection; otherwise,
+    /// <c>true</c> if the server supports secure connections; otherwise,
     /// <c>false</c>.
     /// </value>
     public bool IsSecure {
