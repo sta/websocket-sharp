@@ -623,7 +623,8 @@ namespace WebSocketSharp.Server
     /// configuration used to provide a secure connection.
     /// </value>
     /// <exception cref="InvalidOperationException">
-    /// The server does not support secure connections.
+    /// The get operation is not available if the server does not support
+    /// secure connections.
     /// </exception>
     public ServerSslConfiguration SslConfiguration {
       get {
