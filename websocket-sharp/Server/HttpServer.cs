@@ -620,7 +620,7 @@ namespace WebSocketSharp.Server
     /// </remarks>
     /// <value>
     /// A <see cref="ServerSslConfiguration"/> that represents the
-    /// configuration used to provide a secure connection.
+    /// configuration for secure connections.
     /// </value>
     /// <exception cref="InvalidOperationException">
     /// The get operation is not available if the server does not support
