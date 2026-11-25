@@ -612,7 +612,7 @@ namespace WebSocketSharp.Server
     }
 
     /// <summary>
-    /// Gets the configuration for a secure connection.
+    /// Gets the configuration for secure connections.
     /// </summary>
     /// <remarks>
     /// The configuration is used when the server attempts to start,
