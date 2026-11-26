@@ -415,7 +415,7 @@ namespace WebSocketSharp.Net
     }
 
     /// <summary>
-    /// Gets the configuration for a secure connection.
+    /// Gets the configuration for secure connections.
     /// </summary>
     /// <value>
     /// A <see cref="ServerSslConfiguration"/> that represents the
