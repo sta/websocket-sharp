@@ -819,7 +819,7 @@ namespace WebSocketSharp.Server
       var either = byUser || withPort;
 
       if (!either) {
-        message = "The server certificate for a secure connection is not present.";
+        message = "The server certificate for secure connections is not present.";
 
         return false;
       }
