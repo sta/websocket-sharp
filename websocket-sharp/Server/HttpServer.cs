@@ -60,7 +60,7 @@ namespace WebSocketSharp.Server
   ///   Also the server allows to accept the WebSocket handshake request.
   ///   </para>
   ///   <para>
-  ///   This class can provide multiple WebSocket services.
+  ///   This class supports multiple WebSocket services.
   ///   </para>
   /// </remarks>
   public class HttpServer
