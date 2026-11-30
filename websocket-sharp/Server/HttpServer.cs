@@ -57,10 +57,10 @@ namespace WebSocketSharp.Server
   ///   The server supports HTTP/1.1 version request and response.
   ///   </para>
   ///   <para>
-  ///   Also the server allows to accept the WebSocket handshake request.
+  ///   The server allows to accept the WebSocket handshake request.
   ///   </para>
   ///   <para>
-  ///   This class supports multiple WebSocket services.
+  ///   And the server supports multiple WebSocket services.
   ///   </para>
   /// </remarks>
   public class HttpServer
