@@ -385,7 +385,7 @@ namespace WebSocketSharp.Server
     }
 
     /// <summary>
-    /// Gets a value indicating whether the server provides a secure connection.
+    /// Gets a value indicating whether the server supports secure connections.
     /// </summary>
     /// <value>
     /// <c>true</c> if the server provides a secure connection; otherwise,
