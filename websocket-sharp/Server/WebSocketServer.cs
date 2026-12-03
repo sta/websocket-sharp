@@ -551,7 +551,7 @@ namespace WebSocketSharp.Server
     public ServerSslConfiguration SslConfiguration {
       get {
         if (!_secure) {
-          var msg = "The server does not provide a secure connection.";
+          var msg = "The server does not support secure connections.";
 
           throw new InvalidOperationException (msg);
         }
