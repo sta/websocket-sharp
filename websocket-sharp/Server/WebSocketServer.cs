@@ -875,7 +875,7 @@ namespace WebSocketSharp.Server
           var conf = new ServerSslConfiguration (src);
 
           if (conf.ServerCertificate == null) {
-            var msg = "The server certificate for a secure connection is not present.";
+            var msg = "The server certificate for secure connections is not present.";
 
             throw new InvalidOperationException (msg);
           }
