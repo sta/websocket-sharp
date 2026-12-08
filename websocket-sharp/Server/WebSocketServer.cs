@@ -1171,7 +1171,7 @@ namespace WebSocketSharp.Server
     /// </remarks>
     /// <exception cref="InvalidOperationException">
     ///   <para>
-    ///   The server certificate for a secure connection is not present.
+    ///   The server certificate for secure connections is not present.
     ///   </para>
     ///   <para>
     ///   -or-
